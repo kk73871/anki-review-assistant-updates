@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-23T13:15:23Z",
+  "addon": {
+    "latest_version": "1.0.0",
+    "released_at": "2026-12-23",
+    "changelog": [
+      "首个正式版发布：整合复习页直接编辑、讲解伴随窗口与按 UID 无损更新三大独立可开关模块",
+      "支持 GitHub Pages + jsDelivr + Raw 三线路自动故障切换，国内直连无需代理"
+    ],
+    "download_url": "https://kk73871.github.io/anki-review-assistant-updates/releases/Anki%E5%A4%8D%E4%B9%A0%E5%8A%A9%E6%89%8B_v1.0.0.ankiaddon",
+    "download_urls": [
+      "https://kk73871.github.io/anki-review-assistant-updates/releases/Anki%E5%A4%8D%E4%B9%A0%E5%8A%A9%E6%89%8B_v1.0.0.ankiaddon",
+      "https://fastly.jsdelivr.net/gh/kk73871/anki-review-assistant-updates@main/releases/Anki%E5%A4%8D%E4%B9%A0%E5%8A%A9%E6%89%8B_v1.0.0.ankiaddon",
+      "https://raw.githubusercontent.com/kk73871/anki-review-assistant-updates/main/releases/Anki%E5%A4%8D%E4%B9%A0%E5%8A%A9%E6%89%8B_v1.0.0.ankiaddon"
+    ],
+    "info_url": "https://github.com/kk73871/anki-review-assistant-updates",
+    "sha256": "ca1d3e17aa9af2d3114bed5d579f9ef1292952a2e273098e242e422b1b3f2c11",
+    "size_bytes": 92051
+  },
+  "packs": []
+}
