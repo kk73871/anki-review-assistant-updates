@@ -1,25 +1,24 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T12:55:00Z",
+  "updated_at": "2026-12-27T15:45:00Z",
   "addon": {
-    "latest_version": "1.4.0",
+    "latest_version": "1.5.0",
     "released_at": "2026-12-27",
     "changelog": [
-      "全链路统一为标准 .apkg 格式，彻底淘汰私有补丁格式；兼容老格式与 Anki 23.12+/25.x 新版压缩 .apkg",
-      "支持双击或导入任意 .apkg 更新已有牌组时一步直达无损合并（全新牌组静默走原生导入）",
-      "通用无损合并规则：绝不用空白覆盖已有内容（自动保护任意模板的「笔记」），缺啥自动补啥，复习进度零触碰",
-      "新增「冲突对照与合并」窗口：左栏只读可划选复制、右栏固定为待保存最终编辑区，兼顾一键二选一与结合两者编辑",
-      "新增牌组首页顶部温和更新横幅，发现免费勘误时一键查看更新"
+      "新增电脑端独立中/英文字体设置：支持 3 套跨系统原生经典预设（系统默认 / 柔和等线 / 书卷衬线）与中英混排实时预览",
+      "新增可视化字体浏览弹窗：支持关键词搜索、每行真实字体样张预览，并自动过滤点阵/图标字体及折叠冗余字重变体",
+      "支持按生效范围控制字体（所有卡片模板 / 仅选中的卡片模板），未选模板零干扰，同时保留代码块、公式与纯英文区字体",
+      "新增完整多语言（i18n）支持：覆盖插件菜单、设置窗、伴随侧栏、更新器及复习页交互文案，默认自动跟随 Anki 界面语言（支持简体中文 / English 手动切换）"
     ],
-    "download_url": "https://kk73871.github.io/anki-review-assistant-updates/releases/Anki%E5%A4%8D%E4%B9%A0%E5%8A%A9%E6%89%8B_v1.4.0.ankiaddon",
+    "download_url": "https://kk73871.github.io/anki-review-assistant-updates/releases/Anki%E5%A4%8D%E4%B9%A0%E5%8A%A9%E6%89%8B_v1.5.0.ankiaddon",
     "download_urls": [
-      "https://kk73871.github.io/anki-review-assistant-updates/releases/Anki%E5%A4%8D%E4%B9%A0%E5%8A%A9%E6%89%8B_v1.4.0.ankiaddon",
-      "https://fastly.jsdelivr.net/gh/kk73871/anki-review-assistant-updates@main/releases/Anki%E5%A4%8D%E4%B9%A0%E5%8A%A9%E6%89%8B_v1.4.0.ankiaddon",
-      "https://raw.githubusercontent.com/kk73871/anki-review-assistant-updates/main/releases/Anki%E5%A4%8D%E4%B9%A0%E5%8A%A9%E6%89%8B_v1.4.0.ankiaddon"
+      "https://kk73871.github.io/anki-review-assistant-updates/releases/Anki%E5%A4%8D%E4%B9%A0%E5%8A%A9%E6%89%8B_v1.5.0.ankiaddon",
+      "https://fastly.jsdelivr.net/gh/kk73871/anki-review-assistant-updates@main/releases/Anki%E5%A4%8D%E4%B9%A0%E5%8A%A9%E6%89%8B_v1.5.0.ankiaddon",
+      "https://raw.githubusercontent.com/kk73871/anki-review-assistant-updates/main/releases/Anki%E5%A4%8D%E4%B9%A0%E5%8A%A9%E6%89%8B_v1.5.0.ankiaddon"
     ],
     "info_url": "https://github.com/kk73871/anki-review-assistant-updates",
-    "sha256": "dc3e4d4333ffbfd125b24f509bf8c2d1d4d658da5d5c06314a24d71b0e45820a",
-    "size_bytes": 159078
+    "sha256": "fc33f92980ffd70e42cfb7b71b58805b2fb9b85675f21c646aef05b214a4e769",
+    "size_bytes": 190915
   },
   "packs": []
 }
