@@ -8,4 +8,4 @@
 
 ## 最新插件包
 
-- [Anki复习助手_v1.3.0.ankiaddon](releases/Anki%E5%A4%8D%E4%B9%A0%E5%8A%A9%E6%89%8B_v1.3.0.ankiaddon)
+- [Anki复习助手_v1.4.0.ankiaddon](releases/Anki%E5%A4%8D%E4%B9%A0%E5%8A%A9%E6%89%8B_v1.4.0.ankiaddon)
